@@ -7,7 +7,16 @@
     "dev": "vite",
     "build": "vue-tsc --noEmit && vite build",
     "preview": "vite preview",
-    "typecheck": "vue-tsc --noEmit"
+    "typecheck": "vue-tsc --noEmit",
+    "release": "node release/release-cli.mjs publish",
+    "release:switch": "node release/release-cli.mjs switch",
+    "release:rollback": "node release/release-cli.mjs rollback",
+    "release:list": "node release/release-cli.mjs list",
+    "release:verify": "node release/release-cli.mjs verify",
+    "serve:release": "node release/release-serve.mjs",
+    "test:release": "node --import ./test/loader.mjs --test test/*.test.mjs",
+    "test:runtime": "node --import ./test/loader.mjs --test test/release-runtime.test.mjs",
+    "test": "node --import ./test/loader.mjs --test test/*.test.mjs"
   },
   "dependencies": {
     "vue": "^3.4.21",

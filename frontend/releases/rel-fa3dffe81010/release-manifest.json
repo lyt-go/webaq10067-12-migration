@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "sourceVersion": "1.0.0",
+  "entrypoints": {
+    "workbench": "index.html",
+    "album": "desk.html"
+  },
+  "releaseId": "rel-fa3dffe81010",
+  "files": [
+    {
+      "path": "assets/app-CMAesmtb.css",
+      "size": 9021,
+      "sha256": "30a19d9a8cb7e064351277a73e3693c79ec72c930527690bd12cf31af0fdd888",
+      "lazy": false
+    },
+    {
+      "path": "assets/app-CUBPOIoS.js",
+      "size": 196180,
+      "sha256": "d18a60be5e38f216a5b33706d3f8afa75050cdc917cbb22ac3452219dcfbac86",
+      "lazy": false
+    },
+    {
+      "path": "assets/desk-Dx321UNj.js",
+      "size": 2209,
+      "sha256": "cb88da461b7b26a6285910b89f36cb0dbbe89a1b897165fffa2b42506893ce70",
+      "lazy": false
+    },
+    {
+      "path": "assets/profile-Ozp2hvNy.js",
+      "size": 279,
+      "sha256": "c459cca28f2135cda9262ce8fa9616821a63b152d04e109e16dc4ffd082cdacb",
+      "lazy": true
+    },
+    {
+      "path": "assets/review-store-Ce3ir2uq.js",
+      "size": 6865,
+      "sha256": "f5ae32f705a7e93ef46a0b73da92c1b7bb6fdcde605f72e23508aff2297d97f2",
+      "lazy": false
+    },
+    {
+      "path": "desk.html",
+      "size": 637,
+      "sha256": "990401d2d0f0addcea862da548b12c422caedfa0a9049bd16eda4f330bad33de",
+      "lazy": false
+    },
+    {
+      "path": "index.html",
+      "size": 599,
+      "sha256": "8433d032914aa391dc03fc9a1095cfc64a8094e40b93e8463d60f181dd349c3e",
+      "lazy": false
+    }
+  ]
+}

@@ -3,7 +3,9 @@ import { defineConfig } from 'vite'
 import vue from '@vitejs/plugin-vue'
 
 // 各页面从本地数据服务读取记录，入口位于 src/api/local-service.ts。
+// base 用相对路径：同一份产物要原样发布到 / 与 /releases/<releaseId>/ 等多个不可变地址。
 export default defineConfig({
+  base: './',
   plugins: [vue()],
   resolve: {
     alias: {
